@@ -15,9 +15,15 @@
 **[Personalised Heart-Rate Prediction in Cycling](https://github.com/illorca13/cycling-heart-rate-prediction)**  
 My bachelor's thesis on LSTM models and athlete embeddings for power-based heart-rate prediction.
 
+**[Transfer Learning for Car Model Classification](https://github.com/illorca13/stanford-cars-transfer-learning)**  
+Comparison of training from scratch, feature extraction and fine-tuning with ResNet-18 on the Stanford Cars dataset.
+
+**[Actor Collaboration Network](https://github.com/illorca13/actor-collaboration-network)**  
+Network analysis of IMDb actor collaborations using weighted graphs, centrality and community detection.
+
 **[PyTorch Backpropagation Experiments](https://github.com/illorca13/pytorch-backpropagation-experiments)**  
 Experiments with automatic differentiation, gradient descent and gradient flow in neural networks.
 
 ## Tools
 
-Python · PyTorch · scikit-learn · pandas · Jupyter Notebook · Git
+Python · PyTorch · scikit-learn · pandas · NetworkX · Jupyter Notebook · Git
