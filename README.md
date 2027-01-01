@@ -1,12 +1,23 @@
-# Isabel Llorca Padilla
+<h1 align="center">Hi, I'm Isabel</h1>
 
-I'm a Master's student in Informatics at the University of Zurich (UZH). My main interests are machine learning, deep learning, reinforcement learning and software engineering.
+<p align="center">
+  MSc Informatics student at the University of Zurich (UZH).<br>
+  Interested in machine learning, reinforcement learning and software engineering.
+</p>
 
-## Projects
+<p align="center">
+  <a href="https://www.linkedin.com/in/isabel-llorca-padilla-59bb85313"><img src="./linkedin.svg" alt="LinkedIn" width="146" height="38"></a>&nbsp;
+  <a href="mailto:isabel.llorcapadilla@uzh.ch"><img src="./email.svg" alt="Email" width="146" height="38"></a>
+</p>
 
-- [Personalised Heart-Rate Prediction in Cycling](https://github.com/illorca13/cycling-heart-rate-prediction) — my bachelor's thesis on LSTM models, athlete embeddings and power-based heart-rate prediction.
-- [PyTorch Backpropagation Experiments](https://github.com/illorca13/pytorch-backpropagation-experiments) — experiments with computational graphs, automatic differentiation and gradient flow in PyTorch.
+## Selected projects
+
+**[Personalised Heart-Rate Prediction in Cycling](https://github.com/illorca13/cycling-heart-rate-prediction)**  
+My bachelor's thesis on LSTM models and athlete embeddings for power-based heart-rate prediction.
+
+**[PyTorch Backpropagation Experiments](https://github.com/illorca13/pytorch-backpropagation-experiments)**  
+Experiments with automatic differentiation, gradient descent and gradient flow in neural networks.
 
 ## Tools
 
-Python, PyTorch, Jupyter Notebook, Git
+Python · PyTorch · scikit-learn · pandas · Jupyter Notebook · Git
