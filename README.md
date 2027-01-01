@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Isabel</h1>
 
 <p align="center">
-  MSc Informatics student at the University of Zurich (UZH).<br>
+  MSc Informatics student at the University of Zurich.<br>
   Interested in machine learning, reinforcement learning and software engineering.
 </p>
 
